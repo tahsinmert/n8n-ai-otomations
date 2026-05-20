@@ -1,0 +1,26 @@
+name: Workflow request
+description: Request a new n8n AI automation workflow.
+title: "[Workflow]: "
+labels: ["workflow-request"]
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: Automation goal
+      description: What should the workflow accomplish?
+    validations:
+      required: true
+  - type: textarea
+    id: integrations
+    attributes:
+      label: Integrations
+      description: Which apps, APIs, or services should it use?
+    validations:
+      required: false
+  - type: textarea
+    id: output
+    attributes:
+      label: Desired output
+      description: What should the workflow produce or update?
+    validations:
+      required: false

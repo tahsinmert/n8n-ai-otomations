@@ -1,0 +1,28 @@
+# OS and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Environment and secrets
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+
+# n8n local/runtime artifacts
+.n8n/
+n8n/
+execution-data/
+credentials*.json
+*.log
+
+# Package managers and build outputs
+node_modules/
+dist/
+build/
+coverage/
+.cache/

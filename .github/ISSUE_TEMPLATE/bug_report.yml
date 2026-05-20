@@ -1,0 +1,32 @@
+name: Bug report
+description: Report a broken workflow, import issue, or documentation problem.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What is broken?
+    validations:
+      required: true
+  - type: input
+    id: workflow
+    attributes:
+      label: Workflow file
+      description: Which JSON file is affected?
+    validations:
+      required: false
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: false
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes
+      description: Remove all secrets before pasting logs.
+    validations:
+      required: false
