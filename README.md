@@ -3,7 +3,7 @@
 **TR:** n8n için gelişmiş AI ajanları, otomasyon workflow'ları ve üretime hazır şablonlar.  
 **EN:** Advanced n8n AI agents, automation workflows, and production-ready templates.
 
-**Repository package, bilingual documentation, naming system and maintenance:** Tahsin Mert Mutlu  
+**Automation library package created, organized, documented and maintained by:** Tahsin Mert Mutlu  
 **Upstream attribution:** This repository was reorganized from the public `lucaswalter/n8n-ai-automations` workflow collection. Original upstream workflow authorship remains credited where applicable.
 
 ## Repository Description / Repository Açıklaması
@@ -13,7 +13,7 @@
 
 ## What Is Inside / İçerik
 
-**TR:** Bu repo, n8n'e doğrudan import edilebilen JSON workflow dosyalarından oluşur. Dosyalar daha okunabilir, aranabilir ve ölçeklenebilir bir isimlendirme standardı ile yeniden düzenlenmiştir.  
+**TR:** Bu repo, Tahsin Mert Mutlu tarafından profesyonel bir n8n AI otomasyon kütüphanesi olarak oluşturulmuş, düzenlenmiş ve dokümante edilmiştir. n8n'e doğrudan import edilebilen JSON workflow dosyalarından oluşur. Dosyalar daha okunabilir, aranabilir ve ölçeklenebilir bir isimlendirme standardı ile yeniden düzenlenmiştir.  
 **EN:** This repo contains import-ready n8n JSON workflow files. The files have been renamed with a clearer, searchable, and scalable naming standard.
 
 ## Naming Standard / İsimlendirme Standardı
